@@ -2,6 +2,10 @@
 
 All notable changes to `filament-pan-analytics-widget` will be documented in this file.
 
+## Unreleased - 2026-12-14
+
+- CI: Laravel 11 is no longer tested. Composer refuses every Laravel 11 release because of security advisories, so those jobs could not install. Tests run on Laravel 12 with Testbench 10.
+
 ## 4.1.0 - 2026-10-13
 
 For Filament 3. The Filament 4/5 version continues as 5.x.
