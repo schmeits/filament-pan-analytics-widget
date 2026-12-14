@@ -44,7 +44,7 @@ it('registers the widget as a Livewire component under its public alias', functi
 });
 
 it('accepts the widget on a panel as the README prescribes', function () {
-    expect(Filament::getPanel('test-admin')->getWidgets())->toContain(PanAnalyticsTableWidget::class);
+    expect(Filament::getPanel('test-admin')?->getWidgets())->toContain(PanAnalyticsTableWidget::class);
 });
 
 /**
