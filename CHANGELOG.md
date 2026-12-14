@@ -2,6 +2,10 @@
 
 All notable changes to `filament-pan-analytics-widget` will be documented in this file.
 
+## Unreleased - 2026-12-14
+
+- Tests: PHPStan failed on Filament 5.12 because `Filament::getPanel()` can return null. The panel test now reads the panel with a null-safe call.
+
 ## 5.0.0 - 2026-10-13
 
 For Filament 4 and 5. Filament 3 stays on 4.x (branch `4.x`).
